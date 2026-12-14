@@ -9,3 +9,19 @@ __pycache__/
 data/
 derivatives/
 outputs/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary and backup files
+.#*
+*~
+*.bak
+*.log
+
+# Local synchronization utility
+/sync.sh
